@@ -1,0 +1,10 @@
+# Build context hygiene for the `web` image (context = repo root).
+.git/
+.env
+/backups/
+bakend/venv/
+bakend/__pycache__/
+bakend/virtual environment/
+**/node_modules
+**/dist
+*.log

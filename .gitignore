@@ -1,0 +1,5 @@
+# Never commit real credentials or data backups.
+/.env
+/backups/
+/bakend/db.sqlite3-journal
+__pycache__/

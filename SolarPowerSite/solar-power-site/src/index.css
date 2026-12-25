@@ -1,0 +1,1328 @@
+@font-face {
+  font-family: Iransans;
+  src: url("../public/fonts/IRANSansXV.ttf");
+}
+:root {
+  --navy: #0b1f3a;
+  --navy-dark: #050034;
+
+  --blue: #1769e0;
+  --blue-light: #4d8ff7;
+  --dark-blue: rgb(7, 29, 117);
+
+  --background: #f5f8fc;
+  --white: #ffffff;
+
+  --text: #122033;
+  --text-muted: #66758a;
+
+  --border: #dce4ee;
+
+  --gold: #c9a227;
+  --gold-light: #d9b439;
+  --gold-dark: #a68b1f;
+
+  --green: #0f9d58;
+  --light-green: #ccffcc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+html {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background);
+  font-family: "iransans";
+  color: var(--text);
+  line-height: 2.5rem;
+}
+.navbar {
+  width: 100%;
+  background-color: var(--navy-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 5rem;
+  color: var(--white);
+  padding: 1rem 2rem;
+  position: fixed;
+  z-index: 99;
+}
+
+.nav-btn {
+  width: 8rem;
+  height: 2.3rem;
+  border-radius: 1rem;
+  background-color: var(--gold-light);
+  color: var(--navy-dark);
+  border: none;
+  text-align: center;
+  font-family: "iransans";
+}
+.nav-btn:link,
+.nav-btn:active,
+.nav-btn:visited {
+  text-decoration: none;
+}
+.nav-list {
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+}
+.nav-list li {
+  color: var(--white) !important;
+}
+
+.nav-list .link,
+.nav-list .link:link,
+.nav-list .link:visited,
+.nav-list .link:hover,
+.nav-list .link:active {
+  text-decoration: none;
+  color: var(--white);
+}
+
+.logo-nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-nav img {
+  width: 70px;
+}
+.hero-pic {
+  width: 100%;
+  height: 600px;
+  margin-top: 5rem;
+  margin-bottom: -4rem;
+  z-index: 1;
+}
+.hero {
+  position: relative;
+}
+.hero-btn {
+  width: 15rem;
+  height: 5rem;
+  border-radius: 5rem;
+  background-color: var(--gold-light);
+  color: var(--navy-dark);
+  border: none;
+  font-family: "iransans";
+  position: absolute;
+  top: 72%;
+  right: 12%;
+  z-index: 90;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-btn:link,
+.hero-btn:active,
+.hero-btn:visited {
+  text-decoration: none;
+}
+.right-btn,
+.left-btn {
+  background-color: #e4e2e279;
+  color: var(--text);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.right-btn {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+}
+.left-btn {
+  position: absolute;
+  right: 2%;
+  top: 50%;
+}
+.about-pic {
+  width: 15rem;
+  height: 15rem;
+  margin: 0 5rem;
+}
+.main-about {
+  background: linear-gradient(to bottom, var(--border), var(--background));
+  /* position: relative; */
+  display: flex;
+}
+.about {
+  /* display: flex;
+  flex-direction: column; */
+  width: 31%;
+  margin: 0 5rem;
+  padding: 3rem 0;
+}
+.experience-icon,
+.success-icon,
+.headset,
+.setting,
+.dollar,
+.shield-check,
+.users,
+.telegram,
+.instagram,
+.whatsApp {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.icon-box {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--border), var(--background)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+}
+.element {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.element-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.about-icons {
+  display: flex;
+  justify-content: space-around;
+  width: 60%;
+  margin: 3rem auto;
+}
+.about-context {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.title {
+  color: var(--dark-blue);
+  font-size: 0.9rem;
+}
+
+.q-title1 {
+  padding: 1rem;
+  position: absolute;
+  top: 10%;
+  right: 2%;
+  z-index: 51;
+  width: 20rem;
+  height: 5rem;
+  border: 1px solid var(--dark-blue);
+  text-align: center;
+  border-radius: 3rem;
+}
+.q-title2 {
+  position: relative;
+  z-index: 50;
+  width: 20rem;
+  height: 5rem;
+  border: 1px solid var(--dark-blue);
+  border-radius: 3rem;
+}
+.why-us {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+  margin-top: 5rem;
+  width: 20rem;
+}
+.why-us-context {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 85%;
+  margin: 1rem auto;
+  gap: 1.1rem;
+}
+.item {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--border), var(--background)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+  width: 15rem;
+  height: 11rem;
+  border-radius: 50%;
+  padding: 2rem;
+  font-size: 0.7rem;
+  line-height: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.item-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+.item-icon img {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+.item-r {
+  margin-right: auto;
+}
+.item-l {
+  margin-left: auto;
+}
+.financing-pic {
+  width: 32rem;
+}
+.background {
+  position: relative;
+  overflow: hidden;
+  margin: 2rem 0 0 0;
+}
+
+.bg-blur {
+  position: absolute;
+  inset: 0;
+  background-image: url("../src/assets/panel.png");
+  background-size: cover;
+  background-position: center;
+  filter: blur(12px);
+  transform: scale(1.1);
+  z-index: 1;
+}
+
+.bg-context {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  width: 95%;
+}
+.finance-text {
+  margin-left: 15%;
+  color: var(--white);
+}
+.loan-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 3rem 0;
+  padding-top: 6rem;
+  background: linear-gradient(to bottom, var(--border), var(--background));
+}
+.loan-icon {
+  width: 8rem;
+  height: 8rem;
+  position: absolute;
+  top: -2rem;
+  right: -5rem;
+}
+.steps {
+  width: 100%;
+  margin-top: 3rem;
+}
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--border), var(--background)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+  width: max-content;
+  padding: 1.5rem;
+  border-radius: 8rem;
+}
+.step1,
+.step3 {
+  margin-right: 20%;
+}
+.step2,
+.step4 {
+  margin-right: 62%;
+}
+
+.step1,
+.step2,
+.step3,
+.step4 {
+  display: flex;
+  position: relative;
+}
+.loanStep-btn {
+  width: 14rem;
+  height: 5rem;
+  border-radius: 15rem;
+  background: linear-gradient(to left, var(--navy-dark), var(--gold-light));
+  color: var(--white);
+  border: none;
+  padding: 1rem;
+  font-family: "iransans";
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-top: 6rem;
+}
+.loanStep-btn:link,
+.loanStep-btn:active,
+.loanStep-btn:visited {
+  text-decoration: none;
+  text-align: center;
+}
+.footer-container {
+  background-color: var(--navy-dark);
+  color: var(--white);
+  padding: 8rem 3rem 1rem 3rem;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  position: relative;
+}
+.footer-img {
+  width: 6rem;
+  height: 4rem;
+}
+.footer-context {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.footer-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+.footer-app span {
+  display: flex;
+  gap: 1.5rem;
+  cursor: pointer;
+}
+.footer-address {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer-call {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.copyright {
+  text-align: center;
+}
+.back-btn {
+  position: absolute;
+  top: 15%;
+  left: 47%;
+  padding: 0.5rem;
+  border-radius: 4rem;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--navy-dark), var(--navy-dark)) padding-box,
+    linear-gradient(to right, var(--navy), var(--gold-light)) border-box;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.description {
+  padding-top: 8rem;
+}
+.products-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  min-height: 100vh;
+}
+.error-message {
+  color: rgb(187, 102, 102);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.line {
+  margin: 2rem 0;
+  border-radius: 1rem;
+  width: 100%;
+  height: 0.5rem;
+  background: linear-gradient(to right, var(--navy-dark), var(--gold-light));
+}
+.product-photo {
+  width: 12rem;
+  height: 12rem;
+}
+.card {
+  width: 55rem;
+  height: 22rem;
+  background-color: var(--white);
+  padding: 1rem 2rem 3rem 2rem;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  display: flex;
+  border: 1px solid #ebebeb;
+  gap: 2rem;
+}
+.product-btn {
+  width: 6rem;
+  height: 3rem;
+  padding: 0.5rem;
+  border-radius: 4rem;
+  color: var(--white);
+  border: none;
+  background: linear-gradient(to right, var(--navy-dark), var(--gold-light));
+  cursor: pointer;
+  font-family: "iransans";
+  margin-top: auto;
+}
+.btns-product {
+  display: flex;
+
+  gap: 1rem;
+}
+.line-photo {
+  border-radius: 1rem;
+  width: 100%;
+  height: 0.2rem;
+  background: linear-gradient(to right, var(--navy-dark), var(--gold-light));
+}
+.photo-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.photo-box img {
+  border-radius: 1.5rem;
+}
+.product-btn-next {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--white), var(--white)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+  color: var(--text);
+}
+.product-btn-next:link,
+.product-btn-next:visited,
+.product-btn-next:active {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hidden {
+  visibility: hidden;
+}
+.selected {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--white), var(--white)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+}
+.price-box {
+  color: var(--green);
+}
+.form-message {
+  color: var(--green);
+  background-color: var(--light-green);
+  border-radius: 2rem;
+  padding: 2rem;
+}
+.loan-form {
+  min-height: 100vh;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 1rem;
+  font-size: 0.9rem;
+}
+.form {
+  margin-top: 0.5rem;
+  backdrop-filter: blur(10px);
+  width: 48rem;
+  height: 38rem;
+  border-radius: 2rem;
+  padding: 2rem 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: space-between;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--white), var(--white)) padding-box,
+    linear-gradient(to right, var(--navy-dark), var(--gold-light)) border-box;
+}
+.form-btn {
+  border: none;
+  background: linear-gradient(to bottom, var(--gold-light), var(--navy-dark));
+  cursor: pointer;
+  font-family: "iransans";
+  color: var(--white);
+  width: 10rem;
+  height: 2.5rem;
+  border-radius: 1.5rem;
+}
+.form-btn:link,
+.form-btn:active,
+.form-btn:visited {
+  text-decoration: none;
+  text-align: center;
+}
+form input {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--white), var(--white)) padding-box,
+    linear-gradient(to bottom, var(--navy-dark), var(--gold-light)) border-box;
+  border-radius: 1rem;
+  width: 18rem;
+  height: 2.5rem;
+  padding: 0.5rem;
+  font-family: "iransans";
+}
+.address {
+  width: 37.7rem;
+}
+.form-first-part,
+.form-second-part {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.form-first-part div,
+.form-second-part div {
+  display: flex;
+  flex-direction: column;
+}
+select {
+  border: 1px solid var(--gold-dark);
+  border-radius: 1rem;
+  padding: 0.5rem;
+  font-family: "iransans";
+  outline: var(--gold-dark);
+  width: 18rem;
+}
+.form-btns {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+.form-logo {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+.form-logo-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.5rem;
+}
+.radio {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.bank-account {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 0.5rem;
+}
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.success-message {
+  background-color: var(--light-green);
+  width: 48rem;
+  border-radius: 1.5rem;
+  margin: 1rem 0;
+  border: 1px solid var(--green);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+.greenMessage {
+  color: var(--green);
+}
+.code-box {
+  display: flex;
+  gap: 1rem;
+}
+.contact {
+  background-image: url("./src/assets/bg.png") !important;
+  background-repeat: no-repeat !important;
+  background-size: cover;
+  background-position: center;
+}
+.information {
+  padding-top: 8rem;
+  padding-right: 5rem;
+  padding-left: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.line-contact,
+.line-apps,
+.line-map {
+  border-radius: 1rem;
+  width: 7rem;
+  height: 0.2rem;
+  background: linear-gradient(to right, var(--navy-dark), var(--gold-light));
+}
+.contact-icon {
+  width: 2rem;
+  height: 2rem;
+}
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.apps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 8rem;
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.apps-links {
+  display: flex;
+  padding: 2rem;
+  gap: 1rem;
+}
+.contact-main {
+  display: flex;
+  justify-content: space-between;
+}
+.map-container {
+  padding-top: 8rem;
+  padding-left: 5rem;
+  padding-right: 5rem;
+  margin-bottom: 1.5rem;
+}
+.map-box {
+  padding: 1rem 0;
+}
+.map-box iframe {
+  border-radius: 2rem;
+}
+.mobile-btn {
+  display: none;
+}
+@media (max-width: 767px) {
+  .navbar {
+    height: 4.5rem;
+    padding: 0.7rem 1rem;
+    margin-right: -0.5rem;
+    text-align: center;
+    width: 105%;
+  }
+
+  .nav-list {
+    display: none;
+  }
+
+  .nav-btn {
+    width: 6rem;
+    height: 2.2rem;
+    font-size: 0.75rem;
+    margin-left: 5%;
+  }
+
+  .logo-nav img {
+    width: 55px;
+  }
+
+  /* Hero */
+  .hero-pic {
+    display: none;
+  }
+  .hero-btn {
+    display: none;
+  }
+  .right-btn,
+  .left-btn {
+    display: none;
+  }
+
+  /* About */
+  .main-about {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .mobile-btn {
+    width: 10rem;
+    height: 2.5rem;
+    font-size: 0.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    top: 15rem;
+    left: 0 !important;
+    border-radius: 5rem;
+    background-color: var(--gold-light);
+    color: var(--navy-dark);
+    border: none;
+    font-family: "iransans";
+    cursor: pointer;
+    margin: 1rem 0;
+  }
+  .mobile-btn:link,
+  .mobile-btn:visited,
+  .mobile-btn:active {
+    text-decoration: none;
+  }
+  .click {
+    width: 0.9rem;
+  }
+  .about-pic {
+    width: 10rem;
+    height: 10rem;
+    margin: 2rem auto;
+  }
+
+  .about {
+    width: 90%;
+    margin: 0 auto;
+    padding: 2rem 0;
+    text-align: center;
+  }
+  .about-context {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    padding: 1rem;
+  }
+  .about-pic {
+    margin-bottom: 0;
+    width: 80%;
+    height: auto;
+    margin-top: 4rem;
+  }
+
+  .about-icons {
+    width: 100%;
+    gap: 1.5rem;
+    margin: 2rem auto;
+  }
+
+  .element-container {
+    width: 100%;
+  }
+
+  .why-us {
+    width: 100%;
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+
+  .why-us-context {
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .item {
+    width: 9rem;
+    height: 9rem;
+    padding: 1rem;
+    font-size: 0.4rem;
+    border-radius: 2rem;
+    margin: 0.5rem;
+    font-weight: bold;
+  }
+  .title {
+    font-size: 0.6rem;
+    font-weight: bold;
+  }
+  .mobile-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  .mobile-icon img {
+    width: 0.7rem;
+    height: 0.7rem;
+  }
+
+  .background {
+    margin-top: 1rem;
+  }
+
+  .bg-context {
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 3rem 0;
+  }
+
+  .financing-pic {
+    width: 80%;
+    max-width: 20rem;
+  }
+
+  .finance-text {
+    margin: 0;
+  }
+
+  .loan-steps {
+    padding-top: 4rem;
+    margin-bottom: 2rem;
+  }
+
+  .steps {
+    width: 80%;
+    margin-top: 2rem;
+    gap: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    padding-top: 2rem;
+  }
+
+  .step1,
+  .step2,
+  .step3,
+  .step4 {
+    margin-right: 0;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .step {
+    width: 80%;
+    height: 6rem;
+    max-width: 20rem;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.7rem;
+    line-height: 1.5rem;
+  }
+
+  .loan-icon {
+    width: 5rem;
+    height: 5rem;
+    right: -1rem;
+    top: -1rem;
+  }
+
+  .loanStep-btn {
+    width: 11rem;
+    height: 4rem;
+    font-size: 0.9rem;
+    margin-top: 3rem;
+  }
+
+  /* Footer */
+  .footer-container {
+    padding: 5rem 1rem 1rem;
+    border-top-left-radius: 20%;
+    border-top-right-radius: 20%;
+  }
+
+  .footer-context {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .back-btn {
+    width: 8rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 3%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Products */
+  .description {
+    padding-top: 6rem;
+  }
+
+  .products-box {
+    width: 100%;
+    padding: 0 1rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    min-height: 20rem;
+    padding: 2rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .product-photo {
+    width: 9rem;
+    height: 9rem;
+  }
+
+  .photo-box {
+    width: 100%;
+  }
+
+  .btns-product {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .loan-form {
+    width: 95%;
+    min-height: 100vh;
+    padding-bottom: 2rem;
+    padding: 1rem;
+  }
+
+  .form {
+    width: 100%;
+    height: auto;
+    min-height: 35rem;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .form-first-part,
+  .form-second-part {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .form-first-part div,
+  .form-second-part div {
+    width: 100%;
+  }
+
+  form input,
+  select,
+  .address {
+    width: 100%;
+  }
+
+  .form-btns {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .form-btn {
+    width: 100%;
+    max-width: 15rem;
+  }
+  .bank-account {
+    flex-wrap: wrap;
+  }
+
+  .success-message {
+    width: 95%;
+    text-align: center;
+  }
+
+  /* Contact */
+  .contact-main {
+    flex-direction: column;
+  }
+
+  .information {
+    padding: 6rem 1.5rem 2rem;
+  }
+
+  .apps {
+    padding: 2rem 1.5rem;
+  }
+
+  .apps-links {
+    padding: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .map-container {
+    padding: 2rem 1rem;
+  }
+
+  .map-box iframe {
+    width: 100%;
+    height: 20rem;
+  }
+  footer {
+    border-radius: 2.5rem 2.5rem 0 0 !important;
+  }
+}
+
+@media (max-width: 375px) {
+  body {
+    font-size: 0.8rem;
+  }
+
+  .navbar {
+    padding: 0.6rem 0.7rem;
+  }
+
+  .nav-btn {
+    width: 5.5rem;
+    font-size: 0.7rem;
+  }
+  .about-pic {
+    margin-top: 4rem !important;
+    width: 85%;
+    height: auto;
+  }
+
+  .item {
+    width: 12rem;
+    height: 9rem;
+    font-size: 0.6rem;
+  }
+  .step {
+    line-height: 1.4rem;
+  }
+
+  .q-title {
+    width: 15rem;
+    height: 4rem;
+    font-size: 0.6rem;
+    font-weight: bold;
+  }
+  .q-title1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .card {
+    padding: 2rem;
+  }
+  .loan-form {
+    padding: 1rem;
+  }
+
+  .bank-account {
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  .back-btn {
+    width: 8rem;
+    height: 2.5rem;
+    font-size: 0.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  footer {
+    border-radius: 2.5rem 2.5rem 0 0 !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .navbar {
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-list {
+    gap: 1.5rem;
+  }
+
+  .nav-btn {
+    width: 7rem;
+  }
+  .hero-pic {
+    width: 100%;
+    height: auto;
+  }
+  .hero-btn {
+    width: 10rem;
+    height: 2.5rem;
+    font-size: 0.9rem;
+  }
+  .hero-btn img {
+    width: 1rem;
+    height: 1rem;
+  }
+  .main-about {
+    flex-direction: column;
+  }
+  .right-btn,
+  .left-btn {
+    display: none;
+  }
+  .about {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .about-pic {
+    width: 60%;
+    height: auto;
+    margin: 2rem auto;
+  }
+  .why-us {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .why-us-context {
+    width: 90%;
+    justify-content: center;
+  }
+  .item {
+    width: 10rem;
+    height: 8rem;
+    font-size: 0.5rem;
+    font-weight: bold;
+    line-height: 1rem;
+    text-align: center;
+  }
+  .title {
+    font-size: 0.7rem;
+  }
+  .item-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  .item-icon img {
+    width: 0.9rem;
+    height: 0.9rem;
+  }
+  .bg-context {
+    width: 90%;
+  }
+
+  .financing-pic {
+    width: 25rem;
+  }
+  .steps {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .step1,
+  .step3 {
+    margin-right: 15%;
+  }
+  .card {
+    width: 90%;
+    height: auto;
+  }
+  .bg-context {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+  }
+  .finance-text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .contact-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .back-btn {
+    left: 45%;
+  }
+  .description {
+    padding: 6rem 2rem 0 2rem;
+  }
+  .form {
+    width: 90%;
+    height: max-content;
+  }
+  .form input {
+    width: 25rem;
+  }
+  .form select {
+    width: 25rem;
+  }
+  .address {
+    width: 100%;
+  }
+  .radio-group input {
+    width: inherit;
+  }
+  .form-first-part,
+  .form-second-part {
+    gap: 1rem;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1379px) {
+  .contact-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (min-width: 1024px) {
+  .nav-list {
+    display: flex;
+  }
+  .item {
+    width: 13rem;
+    height: 9rem;
+    font-size: 0.6rem;
+    font-weight: bold;
+    padding: 1rem;
+  }
+  .item-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+  .item-l {
+    margin: auto;
+  }
+  .contact-main {
+    width: 100%;
+  }
+  .main-about {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,54 @@
+name: solar-power
+
+services:
+  backend:
+    build:
+      context: ./bakend
+    image: solar-power-backend:latest
+    env_file:
+      - .env
+    environment:
+      DJANGO_SETTINGS_MODULE: config.production
+      SQLITE_PATH: /data/db.sqlite3
+      MEDIA_ROOT: /data/media
+      STATIC_ROOT: /data/staticfiles
+    volumes:
+      - app_data:/data
+    expose:
+      - "8000"
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/solar_systems/')\"",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile.web
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL}
+    image: solar-power-web:latest
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - app_data:/data:ro
+      - ./deploy/ssl.conf:/etc/nginx/conf.d/ssl.conf:ro
+      - certbot_www:/var/www/certbot:ro
+      - certbot_certs:/etc/letsencrypt:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  app_data:
+  certbot_www:
+  certbot_certs:
